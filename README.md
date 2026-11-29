@@ -4,16 +4,22 @@
 
 ![PHP 8+](https://img.shields.io/badge/PHP_8%2B-1e293b?style=flat-square) ![SQLite (PDO)](https://img.shields.io/badge/SQLite_(PDO)-1e293b?style=flat-square) ![Bootstrap 5](https://img.shields.io/badge/Bootstrap_5-1e293b?style=flat-square) ![4-Column Kanban Grid](https://img.shields.io/badge/4--Column_Kanban_Grid-1e293b?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
-![TaskFlow Kanban Official Banner](assets/banner.svg)
+![TaskFlow Kanban Official Banner](docs/banner.svg)
 
 ## 📌 Executive Overview
 Responsive PHP 8+ and SQLite Kanban board organizing tasks across Todo, In Progress, Review, and Done columns with priority badges and modal creation.
+
+### Key Features
+- Four-column Kanban board (`Todo`, `In Progress`, `Review`, `Done`)
+- HTML5 drag-and-drop transitions synced directly to SQLite PDO backend
+- Live column task counters, priority badges, and task creation modal
+- Automated smoke verification (`tests/smoke.php`)
 
 ---
 
 ## 🏛️ System Architecture
 
-![TaskFlow Kanban Architecture Diagram](assets/diagram.svg)
+![TaskFlow Kanban Architecture Diagram](docs/diagram.svg)
 
 ---
 
@@ -21,7 +27,7 @@ Responsive PHP 8+ and SQLite Kanban board organizing tasks across Todo, In Progr
 
 Below is a genuine live capture rendered from the running local application:
 
-![TaskFlow Kanban Live Interface](assets/screenshot.png)
+![TaskFlow Kanban Live Interface](docs/preview.png)
 
 ---
 
